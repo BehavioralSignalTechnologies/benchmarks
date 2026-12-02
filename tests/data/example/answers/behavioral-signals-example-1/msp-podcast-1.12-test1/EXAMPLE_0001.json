@@ -1,0 +1,75 @@
+{
+  "modelVersion": "example-1",
+  "results": [
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "3.320",
+      "task": "emotion",
+      "prediction": [
+        {
+          "label": "angry",
+          "posterior": "0.6284"
+        },
+        {
+          "label": "sad",
+          "posterior": "0.193"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.1687"
+        },
+        {
+          "label": "happy",
+          "posterior": "0.0099"
+        }
+      ],
+      "finalLabel": "angry",
+      "level": "utterance"
+    },
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "3.320",
+      "task": "positivity",
+      "prediction": [
+        {
+          "label": "negative",
+          "posterior": "0.4291"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.3779"
+        },
+        {
+          "label": "positive",
+          "posterior": "0.193"
+        }
+      ],
+      "finalLabel": "negative",
+      "level": "utterance"
+    },
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "3.320",
+      "task": "strength",
+      "prediction": [
+        {
+          "label": "weak",
+          "posterior": "0.5661"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.288"
+        },
+        {
+          "label": "strong",
+          "posterior": "0.1459"
+        }
+      ],
+      "finalLabel": "weak",
+      "level": "utterance"
+    }
+  ]
+}

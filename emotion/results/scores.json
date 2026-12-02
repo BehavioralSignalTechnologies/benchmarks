@@ -1,0 +1,99 @@
+{
+  "datasets": {
+    "crema-d": {
+      "clips": 4900,
+      "emotion_clips": 4900,
+      "systems": {
+        "behavioral-signals-7.9.2": {
+          "emotion": {
+            "accuracy": 0.533061,
+            "macro_f1": 0.505754,
+            "mean_recall": 0.547097,
+            "no_answer": 0,
+            "outside_four": 0
+          }
+        }
+      }
+    },
+    "crema-d-perceived": {
+      "clips": 4900,
+      "emotion_clips": 3378,
+      "systems": {
+        "behavioral-signals-7.9.2": {
+          "emotion": {
+            "accuracy": 0.781231,
+            "macro_f1": 0.606075,
+            "mean_recall": 0.644855,
+            "no_answer": 0,
+            "outside_four": 0
+          }
+        }
+      }
+    },
+    "iemocap-session5": {
+      "clips": 2170,
+      "emotion_clips": 1241,
+      "systems": {
+        "behavioral-signals-7.9.2": {
+          "arousal": {
+            "accuracy": 0.734101,
+            "ccc": 0.711803,
+            "macro_f1": 0.6257,
+            "mean_recall": 0.620011,
+            "no_answer": 0
+          },
+          "emotion": {
+            "accuracy": 0.668815,
+            "macro_f1": 0.667126,
+            "mean_recall": 0.683007,
+            "no_answer": 0,
+            "outside_four": 0
+          },
+          "valence": {
+            "accuracy": 0.591244,
+            "ccc": 0.613778,
+            "macro_f1": 0.593555,
+            "mean_recall": 0.591603,
+            "no_answer": 0
+          }
+        }
+      }
+    },
+    "msp-podcast-1.12-test1": {
+      "clips": 5000,
+      "emotion_clips": 3570,
+      "systems": {
+        "behavioral-signals-7.9.2": {
+          "arousal": {
+            "accuracy": 0.6826,
+            "ccc": 0.64938,
+            "macro_f1": 0.625822,
+            "mean_recall": 0.627343,
+            "no_answer": 0
+          },
+          "emotion": {
+            "accuracy": 0.666106,
+            "macro_f1": 0.634185,
+            "mean_recall": 0.656353,
+            "no_answer": 0,
+            "outside_four": 0
+          },
+          "valence": {
+            "accuracy": 0.6652,
+            "ccc": 0.603882,
+            "macro_f1": 0.645037,
+            "mean_recall": 0.657865,
+            "no_answer": 0
+          }
+        }
+      }
+    }
+  },
+  "inputs": {
+    "clips/crema-d.txt": "591a2420ae6850f423a9ac8f9913c7c9a13c60d06eae33d6dc3365c4efb9f64a",
+    "clips/iemocap-session5.txt": "70287a5c0d2ca45d0164d1d59f7d958fa03bc3c88a6748b8655b389ca65f9853",
+    "clips/msp-podcast-1.12-test1.txt": "376b87d718ae67c659a56ee5d70e6f723d55760a5e1fc96a3f09379e11f619ed",
+    "mappings/behavioral-signals.json": "2ec4376e5b3868cc9c59de684c0c449769d2738c8f376e45c9922d182897d925",
+    "results/sources.json": "80f9fe0091f4df9edd4df369e8fe447583cec775b606a5d881baf10dbacdcbe6"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "systems": [
+    {
+      "system": "behavioral-signals",
+      "name": "Behavioral Signals API",
+      "model_version": "example-1",
+      "run_date": "2026-01-01",
+      "url": "https://example.invalid/behavioral-signals-example-1.tar.gz",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

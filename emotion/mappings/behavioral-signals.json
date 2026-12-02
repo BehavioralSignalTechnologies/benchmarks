@@ -1,0 +1,23 @@
+{
+  "tasks": {
+    "emotion": "emotion",
+    "valence": "positivity",
+    "arousal": "strength"
+  },
+  "emotion": {
+    "angry": "angry",
+    "happy": "happy",
+    "neutral": "neutral",
+    "sad": "sad"
+  },
+  "valence": {
+    "negative": "low",
+    "neutral": "middle",
+    "positive": "high"
+  },
+  "arousal": {
+    "weak": "low",
+    "neutral": "middle",
+    "strong": "high"
+  }
+}

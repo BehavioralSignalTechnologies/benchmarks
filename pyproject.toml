@@ -1,0 +1,36 @@
+[project]
+name = "behavioralsignals-benchmarks"
+version = "0.1.0"
+description = "Reproductions of the published benchmarks of the Behavioral Signals API"
+readme = "README.md"
+authors = [{ name = "Behavioral Signal Technologies" }]
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.optional-dependencies]
+api = ["behavioralsignals>=1.4.0"]
+dev = [
+    "pytest>=8,<9.2",
+    "ruff==0.16.8",
+]
+
+[project.scripts]
+benchmark = "benchmarks.cli:main"
+
+[project.urls]
+Repository = "https://github.com/BehavioralSignalTechnologies/benchmarks"
+Issues = "https://github.com/BehavioralSignalTechnologies/benchmarks/issues"
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

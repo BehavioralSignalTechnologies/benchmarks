@@ -1,0 +1,13 @@
+FileName,EmoClass,EmoAct,EmoVal,EmoDom,SpkrID,Gender,Split_Set
+EXAMPLE_0001.wav,A,2.3,3.1,4.0,1,Female,Test1
+EXAMPLE_0002.wav,H,4.2,1.9,4.0,6,Female,Test1
+EXAMPLE_0003.wav,N,6.0,4.4,4.0,4,Female,Test1
+EXAMPLE_0004.wav,S,3.7,1.7,4.0,2,Female,Test1
+EXAMPLE_0005.wav,N,4.3,2.7,4.0,1,Female,Test1
+EXAMPLE_0006.wav,H,2.1,5.6,4.0,4,Female,Test1
+EXAMPLE_0007.wav,X,4.4,4.7,4.0,1,Female,Test1
+EXAMPLE_0008.wav,A,3.5,4.4,4.0,4,Female,Test1
+EXAMPLE_0009.wav,N,5.8,1.7,4.0,5,Female,Test1
+EXAMPLE_0010.wav,S,4.2,3.6,4.0,5,Female,Test1
+EXAMPLE_0011.wav,U,4.9,4.3,4.0,2,Female,Test1
+EXAMPLE_0012.wav,N,4.7,4.4,4.0,6,Female,Test1

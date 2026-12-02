@@ -1,0 +1,215 @@
+{
+  "modelVersion": "example-1",
+  "results": [
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "1.426",
+      "task": "emotion",
+      "prediction": [
+        {
+          "label": "sad",
+          "posterior": "0.5529"
+        },
+        {
+          "label": "happy",
+          "posterior": "0.1821"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.1559"
+        },
+        {
+          "label": "angry",
+          "posterior": "0.1091"
+        }
+      ],
+      "finalLabel": "sad",
+      "level": "utterance"
+    },
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "1.426",
+      "task": "positivity",
+      "prediction": [
+        {
+          "label": "neutral",
+          "posterior": "0.4639"
+        },
+        {
+          "label": "positive",
+          "posterior": "0.2777"
+        },
+        {
+          "label": "negative",
+          "posterior": "0.2584"
+        }
+      ],
+      "finalLabel": "neutral",
+      "level": "utterance"
+    },
+    {
+      "id": "0",
+      "startTime": "0.000",
+      "endTime": "1.426",
+      "task": "strength",
+      "prediction": [
+        {
+          "label": "weak",
+          "posterior": "0.5801"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.2495"
+        },
+        {
+          "label": "strong",
+          "posterior": "0.1704"
+        }
+      ],
+      "finalLabel": "weak",
+      "level": "utterance"
+    },
+    {
+      "id": "1",
+      "startTime": "1.626",
+      "endTime": "4.895",
+      "task": "emotion",
+      "prediction": [
+        {
+          "label": "neutral",
+          "posterior": "0.6539"
+        },
+        {
+          "label": "sad",
+          "posterior": "0.1762"
+        },
+        {
+          "label": "angry",
+          "posterior": "0.107"
+        },
+        {
+          "label": "happy",
+          "posterior": "0.0629"
+        }
+      ],
+      "finalLabel": "neutral",
+      "level": "utterance"
+    },
+    {
+      "id": "1",
+      "startTime": "1.626",
+      "endTime": "4.895",
+      "task": "positivity",
+      "prediction": [
+        {
+          "label": "neutral",
+          "posterior": "0.3943"
+        },
+        {
+          "label": "negative",
+          "posterior": "0.309"
+        },
+        {
+          "label": "positive",
+          "posterior": "0.2967"
+        }
+      ],
+      "finalLabel": "neutral",
+      "level": "utterance"
+    },
+    {
+      "id": "1",
+      "startTime": "1.626",
+      "endTime": "4.895",
+      "task": "strength",
+      "prediction": [
+        {
+          "label": "weak",
+          "posterior": "0.4764"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.3596"
+        },
+        {
+          "label": "strong",
+          "posterior": "0.1641"
+        }
+      ],
+      "finalLabel": "weak",
+      "level": "utterance"
+    },
+    {
+      "id": "2",
+      "startTime": "5.095",
+      "endTime": "7.563",
+      "task": "emotion",
+      "prediction": [
+        {
+          "label": "neutral",
+          "posterior": "0.5663"
+        },
+        {
+          "label": "angry",
+          "posterior": "0.2637"
+        },
+        {
+          "label": "happy",
+          "posterior": "0.1191"
+        },
+        {
+          "label": "sad",
+          "posterior": "0.0509"
+        }
+      ],
+      "finalLabel": "neutral",
+      "level": "utterance"
+    },
+    {
+      "id": "2",
+      "startTime": "5.095",
+      "endTime": "7.563",
+      "task": "positivity",
+      "prediction": [
+        {
+          "label": "positive",
+          "posterior": "0.3487"
+        },
+        {
+          "label": "negative",
+          "posterior": "0.3486"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.3027"
+        }
+      ],
+      "finalLabel": "positive",
+      "level": "utterance"
+    },
+    {
+      "id": "2",
+      "startTime": "5.095",
+      "endTime": "7.563",
+      "task": "strength",
+      "prediction": [
+        {
+          "label": "weak",
+          "posterior": "0.5377"
+        },
+        {
+          "label": "neutral",
+          "posterior": "0.2353"
+        },
+        {
+          "label": "strong",
+          "posterior": "0.227"
+        }
+      ],
+      "finalLabel": "weak",
+      "level": "utterance"
+    }
+  ]
+}

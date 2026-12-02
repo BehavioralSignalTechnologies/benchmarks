@@ -1,0 +1,112 @@
+{
+  "msp-podcast-1.12-test1": {
+    "label_files": {
+      "Labels/labels_consensus.csv": "395f978cf52720d1d07c0dbda3d59b664660d2dde5d5da85dde269733968d1fc"
+    },
+    "label_values": "1f05670a015510323de543bc998aa05bb031f0cef17a10bf73044c26b66016b8",
+    "classes": {
+      "emotion": {
+        "angry": 682,
+        "happy": 1217,
+        "neutral": 1371,
+        "sad": 300,
+        "not counted": 1430
+      },
+      "valence": {
+        "low": 1281,
+        "middle": 2904,
+        "high": 815
+      },
+      "arousal": {
+        "low": 456,
+        "middle": 2923,
+        "high": 1621
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 28122.768
+    }
+  },
+  "iemocap-session5": {
+    "label_files": {
+      "Session5/dialog/EmoEvaluation/Ses05F_impro01.txt": "1c8e6cc45571fa59a9a6dde1c178042df125777fed83f073d128363fc838cc09",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro02.txt": "59ce7264903173f02a3372d268a706612c1cf0a27f468af9b897b9876ae74dbb",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro03.txt": "b5795cf9fa1ecc2fe349ff42f2113e75c951657e9ed5a531f1129fda2801b410",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro04.txt": "203537979f6dc43059e755bb0c88075c0961eab7c8e8dfcb9988feb2680feccf",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro05.txt": "a96117ab9f6268dc73d0b8c14aaf013a5d1bf081836bb508d2c215a939526b2f",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro06.txt": "f3f3c503e504e56818174fd5952471b2f8f9eb51577b78297c9a5a83be710754",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro07.txt": "a80d766b2cfec3600ced555cae28d8f914bece69a840226a5bb9beeaccaae558",
+      "Session5/dialog/EmoEvaluation/Ses05F_impro08.txt": "771440e9e072cb249baa4427b7980da427d1f5dc8488172e220b5342b2d78f74",
+      "Session5/dialog/EmoEvaluation/Ses05F_script01_1.txt": "761b955149fc17f4144e8743f6c2c65568b411fe63211cb9a13575aa31cea0fa",
+      "Session5/dialog/EmoEvaluation/Ses05F_script01_2.txt": "74f3d36c59a19844ca0e159ab79aa358a9e7a45afad58ae67805513f9e2b4874",
+      "Session5/dialog/EmoEvaluation/Ses05F_script01_3.txt": "b665423b33773182af94f1a4fa44b4a4fb851a2ed994eefeade4c874a045f5fc",
+      "Session5/dialog/EmoEvaluation/Ses05F_script02_1.txt": "077f675f1b7915af0a6c4b8cecfb0766400fd9a703057c5acea1a55b7c7aa06b",
+      "Session5/dialog/EmoEvaluation/Ses05F_script02_2.txt": "826382c24a04eb80195635f54ec338d870b2a511a4e059881c3e5728d3a0cd0e",
+      "Session5/dialog/EmoEvaluation/Ses05F_script03_1.txt": "12f4d6b871e44c65a11a75cc0dd86cc215251acf20f95e00f97fe8b92ab7978e",
+      "Session5/dialog/EmoEvaluation/Ses05F_script03_2.txt": "bcd22f55ee7684a945bddaa4a6b29df201594fbe9f1af9564fc83651dc9ec0ae",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro01.txt": "2690c6e385d8305826d08ef487b47a4291b71157e465aa3c145c73f8c2f335da",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro02.txt": "bc20df43e5e2637f5f7743f38886ac576c999a09602665e79608957349057a4d",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro03.txt": "1135ea99746c2057f63b2d77eca1660fb3a2255ed6b2e8cf5d4516dc186df8f4",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro04.txt": "7994986f2d41972f3419553332b47e34f3b19c8be3a24288031b5268cdeb8ddb",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro05.txt": "de40a29cd8149ea6f1c6a2610400d933f4699cefb7f4454fed6e2433036a818f",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro06.txt": "ac0f37fd94f6e592283640792de4fbaf77743fb130b28f8aa1a62d173ab24ef0",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro07.txt": "5521de50b6caccc8c538c357a089ed42ad6074801dc9a9fbe2fd47e158784fa7",
+      "Session5/dialog/EmoEvaluation/Ses05M_impro08.txt": "f667f4ae2f2efd0504876eabcee64555813d3aac8c00af80473f7cb539a13610",
+      "Session5/dialog/EmoEvaluation/Ses05M_script01_1.txt": "53d1d05d28b0c3378cf7f62fec148e71713632299bd28a8ab3e154f34d83b849",
+      "Session5/dialog/EmoEvaluation/Ses05M_script01_1b.txt": "ca91cd682ac52f076d48e3c4b7dbf222a9a59b70d42fa50b613d9bb4f53cc364",
+      "Session5/dialog/EmoEvaluation/Ses05M_script01_2.txt": "f4d7b19c3fecdd158108d58ad9b0dc949db2f00b0f3125b61d5fc8dfad72f647",
+      "Session5/dialog/EmoEvaluation/Ses05M_script01_3.txt": "706f08015dffe1ac37aa6d1c5027aa415852c45646735c49f4af6e824931af7a",
+      "Session5/dialog/EmoEvaluation/Ses05M_script02_1.txt": "283de93edc63eba78bbe79c1880e1a838308f5a910073d134d905ea54a853efa",
+      "Session5/dialog/EmoEvaluation/Ses05M_script02_2.txt": "c0b7261bbd8b148a6f5e4863986e254495381b5bdcfbee309601ee8c0f9ff8a3",
+      "Session5/dialog/EmoEvaluation/Ses05M_script03_1.txt": "f8ec925e5935727db36f7d3d94966f5dfd0090a3a0813647e683de580d9dc058",
+      "Session5/dialog/EmoEvaluation/Ses05M_script03_2.txt": "3de49f9a035ece2ad8282dd7b290253c0a49585b71d6772d1a5bcbba903545b2"
+    },
+    "label_values": "ee5fba3833f906927840e465ecfd28caaa71269f9b48c4952a35356dda6a7b5b",
+    "classes": {
+      "emotion": {
+        "angry": 170,
+        "happy": 442,
+        "neutral": 384,
+        "sad": 245,
+        "not counted": 929
+      },
+      "valence": {
+        "low": 799,
+        "middle": 883,
+        "high": 488
+      },
+      "arousal": {
+        "low": 258,
+        "middle": 1503,
+        "high": 409
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 9503.838
+    }
+  },
+  "crema-d": {
+    "label_files": {
+      "processedResults/tabulatedVotes.csv": "774d9d759cb5caf2542758a39eca8c0f1d2777f9987ff5d5adf8066d192f377b"
+    },
+    "label_values": "11616f70f6827d7ad5588abf657cf01a69a9781fdd3deb1f2f5e9e5c6834e1ae",
+    "classes": {
+      "emotion": {
+        "angry": 704,
+        "happy": 251,
+        "neutral": 2280,
+        "sad": 143,
+        "not counted": 1522
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 12199.822
+    }
+  }
+}

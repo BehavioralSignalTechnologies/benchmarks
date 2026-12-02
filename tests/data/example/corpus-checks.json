@@ -1,0 +1,82 @@
+{
+  "msp-podcast-1.12-test1": {
+    "label_files": {
+      "Labels/labels_consensus.csv": "455dd4a49d5e3d750a95355c222b02ca57854c6ae82201eb88804c0ef4ae9579"
+    },
+    "label_values": "d3c6bb8d86427e2ee9e99988a9b169afb104243ff8dc5a35047bb73342a62b3a",
+    "classes": {
+      "emotion": {
+        "angry": 2,
+        "happy": 2,
+        "neutral": 4,
+        "sad": 2,
+        "not counted": 2
+      },
+      "valence": {
+        "low": 4,
+        "middle": 7,
+        "high": 1
+      },
+      "arousal": {
+        "low": 2,
+        "middle": 8,
+        "high": 2
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 12.0
+    }
+  },
+  "iemocap-session5": {
+    "label_files": {
+      "Session5/dialog/EmoEvaluation/Ses05F_example01.txt": "f16a5494913fcf3450e05fb5a132fd55dbdfc48506759a1131ebcd1a1f2d5773"
+    },
+    "label_values": "582b7732225e775610b031c39a67cafacc0388caa3e41e70a0423905f0a3a74b",
+    "classes": {
+      "emotion": {
+        "angry": 2,
+        "happy": 3,
+        "neutral": 3,
+        "sad": 2,
+        "not counted": 2
+      },
+      "valence": {
+        "low": 4,
+        "middle": 5,
+        "high": 3
+      },
+      "arousal": {
+        "low": 2,
+        "middle": 4,
+        "high": 6
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 12.0
+    }
+  },
+  "crema-d": {
+    "label_files": {
+      "processedResults/tabulatedVotes.csv": "c6a63e003f9fa42b5d639775fa4e536cfd857febd4ec5fa4026d7a7c4aa7d8e8"
+    },
+    "label_values": "b6b159fdf44f84327a366bf997af96e121c6cc72d7abfa60ac0f4688aca94de9",
+    "classes": {
+      "emotion": {
+        "angry": 1,
+        "happy": 1,
+        "neutral": 3,
+        "sad": 2,
+        "not counted": 3
+      }
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "seconds": 10.0
+    }
+  }
+}

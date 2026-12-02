@@ -1,0 +1,37 @@
+{
+  "dataset": "internal-test-set",
+  "clips": {
+    "emotion": 2000,
+    "valence": 1500,
+    "arousal": 1500
+  },
+  "systems": [
+    {
+      "system": "behavioral-signals",
+      "name": "Behavioral Signals API",
+      "model_version": "example-1",
+      "run_date": "2026-01-01",
+      "scores": {
+        "emotion": {
+          "accuracy": 0.713,
+          "mean_recall": 0.713,
+          "macro_f1": 0.7031,
+          "no_answer": 3,
+          "outside_four": 0
+        },
+        "valence": {
+          "accuracy": 0.654,
+          "mean_recall": 0.654,
+          "macro_f1": 0.6488,
+          "no_answer": 2
+        },
+        "arousal": {
+          "accuracy": 0.6813,
+          "mean_recall": 0.6813,
+          "macro_f1": 0.6702,
+          "no_answer": 2
+        }
+      }
+    }
+  ]
+}
